@@ -5,8 +5,8 @@
 
 ## Team Members
 
-🦸
-🦹
+🦸 Keshwanth Puligulla
+🦹 Viti Eachambadi
 
 ## 🎓 Learning Objectives
 
