@@ -17,7 +17,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_c2d8ec477bc76efaad103da204c3c8ab {
+                #map_7cfb1b447ed2f0b066fc9ae1a8da02cb {
                     position: relative;
                     width: 100.0%;
                     height: 100.0%;
@@ -78,7 +78,7 @@
 <body>
     
     
-            <div class="folium-map" id="map_c2d8ec477bc76efaad103da204c3c8ab" ></div>
+            <div class="folium-map" id="map_7cfb1b447ed2f0b066fc9ae1a8da02cb" ></div>
         
     
             
@@ -87,8 +87,8 @@
 <script>
     
     
-            var map_c2d8ec477bc76efaad103da204c3c8ab = L.map(
-                "map_c2d8ec477bc76efaad103da204c3c8ab",
+            var map_7cfb1b447ed2f0b066fc9ae1a8da02cb = L.map(
+                "map_7cfb1b447ed2f0b066fc9ae1a8da02cb",
                 {
                     center: [20.0, 0.0],
                     crs: L.CRS.EPSG3857,
@@ -103,13 +103,13 @@
 
                 }
             );
-            L.control.scale().addTo(map_c2d8ec477bc76efaad103da204c3c8ab);
+            L.control.scale().addTo(map_7cfb1b447ed2f0b066fc9ae1a8da02cb);
 
             
 
         
     
-            var tile_layer_b9a91c020e24bdab29dd370d96c68686 = L.tileLayer(
+            var tile_layer_ccb91a5ab279994fc40151a023886b09 = L.tileLayer(
                 "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
                 {
   "minZoom": 0,
@@ -126,7 +126,7 @@
             );
         
     
-            tile_layer_b9a91c020e24bdab29dd370d96c68686.addTo(map_c2d8ec477bc76efaad103da204c3c8ab);
+            tile_layer_ccb91a5ab279994fc40151a023886b09.addTo(map_7cfb1b447ed2f0b066fc9ae1a8da02cb);
         
     
             L.control.fullscreen(
@@ -136,7 +136,7 @@
   "titleCancel": "Exit Full Screen",
   "forceSeparateButton": false,
 }
-            ).addTo(map_c2d8ec477bc76efaad103da204c3c8ab);
+            ).addTo(map_7cfb1b447ed2f0b066fc9ae1a8da02cb);
         
     
             var options = {
@@ -145,16 +145,16 @@
               edit: {},
             }
                 // FeatureGroup is to store editable layers.
-                var drawnItems_draw_control_7651fbc59fdccebd42cb951c16ced1e8 =
+                var drawnItems_draw_control_dcfae72adafeb2e09e829198fb9b21ff =
                     new L.featureGroup().addTo(
-                        map_c2d8ec477bc76efaad103da204c3c8ab
+                        map_7cfb1b447ed2f0b066fc9ae1a8da02cb
                     );
 
-            options.edit.featureGroup = drawnItems_draw_control_7651fbc59fdccebd42cb951c16ced1e8;
-            var draw_control_7651fbc59fdccebd42cb951c16ced1e8 = new L.Control.Draw(
+            options.edit.featureGroup = drawnItems_draw_control_dcfae72adafeb2e09e829198fb9b21ff;
+            var draw_control_dcfae72adafeb2e09e829198fb9b21ff = new L.Control.Draw(
                 options
-            ).addTo( map_c2d8ec477bc76efaad103da204c3c8ab );
-            map_c2d8ec477bc76efaad103da204c3c8ab.on(L.Draw.Event.CREATED, function(e) {
+            ).addTo( map_7cfb1b447ed2f0b066fc9ae1a8da02cb );
+            map_7cfb1b447ed2f0b066fc9ae1a8da02cb.on(L.Draw.Event.CREATED, function(e) {
                 var layer = e.layer,
                     type = e.layerType;
                 var coords = JSON.stringify(layer.toGeoJSON());
@@ -162,16 +162,16 @@
                     alert(coords);
                     console.log(coords);
                 });
-                drawnItems_draw_control_7651fbc59fdccebd42cb951c16ced1e8.addLayer(layer);
+                drawnItems_draw_control_dcfae72adafeb2e09e829198fb9b21ff.addLayer(layer);
             });
-            map_c2d8ec477bc76efaad103da204c3c8ab.on('draw:created', function(e) {
-                drawnItems_draw_control_7651fbc59fdccebd42cb951c16ced1e8.addLayer(e.layer);
+            map_7cfb1b447ed2f0b066fc9ae1a8da02cb.on('draw:created', function(e) {
+                drawnItems_draw_control_dcfae72adafeb2e09e829198fb9b21ff.addLayer(e.layer);
             });
 
             
         
     
-            var measure_control_4e0829e61eb37790e1d7da3aee2b4f0d = new L.Control.Measure(
+            var measure_control_993896b7f3a284c019e63355e0880620 = new L.Control.Measure(
                 {
   "position": "bottomleft",
   "primaryLengthUnit": "meters",
@@ -179,7 +179,7 @@
   "primaryAreaUnit": "sqmeters",
   "secondaryAreaUnit": "acres",
 });
-            map_c2d8ec477bc76efaad103da204c3c8ab.addControl(measure_control_4e0829e61eb37790e1d7da3aee2b4f0d);
+            map_7cfb1b447ed2f0b066fc9ae1a8da02cb.addControl(measure_control_993896b7f3a284c019e63355e0880620);
 
             // Workaround for using this plugin with Leaflet>=1.8.0
             // https://github.com/ljagis/leaflet-measure/issues/171
@@ -199,7 +199,7 @@
         
     
 
-            var geocoderOpts_geocoder_ab7f3654cc550f315250f5f025565d63 = {
+            var geocoderOpts_geocoder_efe888284d725014acc0f11c405c8bd8 = {
   "collapsed": true,
   "position": "topleft",
   "defaultMarkGeocode": true,
@@ -210,23 +210,23 @@
 };
 
             // note: geocoder name should start with lowercase
-            var geocoderName_geocoder_ab7f3654cc550f315250f5f025565d63 = geocoderOpts_geocoder_ab7f3654cc550f315250f5f025565d63["provider"];
+            var geocoderName_geocoder_efe888284d725014acc0f11c405c8bd8 = geocoderOpts_geocoder_efe888284d725014acc0f11c405c8bd8["provider"];
 
-            var customGeocoder_geocoder_ab7f3654cc550f315250f5f025565d63 = L.Control.Geocoder[ geocoderName_geocoder_ab7f3654cc550f315250f5f025565d63 ](
-                geocoderOpts_geocoder_ab7f3654cc550f315250f5f025565d63['providerOptions']
+            var customGeocoder_geocoder_efe888284d725014acc0f11c405c8bd8 = L.Control.Geocoder[ geocoderName_geocoder_efe888284d725014acc0f11c405c8bd8 ](
+                geocoderOpts_geocoder_efe888284d725014acc0f11c405c8bd8['providerOptions']
             );
-            geocoderOpts_geocoder_ab7f3654cc550f315250f5f025565d63["geocoder"] = customGeocoder_geocoder_ab7f3654cc550f315250f5f025565d63;
+            geocoderOpts_geocoder_efe888284d725014acc0f11c405c8bd8["geocoder"] = customGeocoder_geocoder_efe888284d725014acc0f11c405c8bd8;
 
             L.Control.geocoder(
-                geocoderOpts_geocoder_ab7f3654cc550f315250f5f025565d63
+                geocoderOpts_geocoder_efe888284d725014acc0f11c405c8bd8
             ).on('markgeocode', function(e) {
-                var zoom = geocoderOpts_geocoder_ab7f3654cc550f315250f5f025565d63['zoom'] || map_c2d8ec477bc76efaad103da204c3c8ab.getZoom();
-                map_c2d8ec477bc76efaad103da204c3c8ab.setView(e.geocode.center, zoom);
-            }).addTo(map_c2d8ec477bc76efaad103da204c3c8ab);
+                var zoom = geocoderOpts_geocoder_efe888284d725014acc0f11c405c8bd8['zoom'] || map_7cfb1b447ed2f0b066fc9ae1a8da02cb.getZoom();
+                map_7cfb1b447ed2f0b066fc9ae1a8da02cb.setView(e.geocode.center, zoom);
+            }).addTo(map_7cfb1b447ed2f0b066fc9ae1a8da02cb);
 
         
     
-            map_c2d8ec477bc76efaad103da204c3c8ab.fitBounds(
+            map_7cfb1b447ed2f0b066fc9ae1a8da02cb.fitBounds(
                 [[20, 0], [20, 0]],
                 {"maxZoom": 2}
             );
@@ -249,61 +249,61 @@
             );
         
     
-            tile_layer_ee80f4c56756b8dba7a4bdd71bf11662.addTo(map_c2d8ec477bc76efaad103da204c3c8ab);
+            tile_layer_ee80f4c56756b8dba7a4bdd71bf11662.addTo(map_7cfb1b447ed2f0b066fc9ae1a8da02cb);
         
     
-        function geo_json_0c5b6fb61337a93ed753778f9c327419_styler(feature) {
+        function geo_json_a92aa797cbe2cb6cc3d047f63448ac21_styler(feature) {
             switch(feature.id) {
-                case "0": case "4": case "7": case "14": case "15": case "22": 
+                case "0": case "1": case "10": case "11": case "14": case "15": case "18": case "20": case "21": case "22": 
                     return {"fillColor": "#3CB371", "weight": 2};
-                case "1": case "6": case "8": case "16": case "25": 
-                    return {"fillColor": "#4682B4", "weight": 2};
-                case "2": case "9": case "10": case "11": case "13": case "17": case "19": case "21": case "23": case "24": 
-                    return {"fillColor": "#B22222", "weight": 2};
-                default:
+                case "2": case "5": case "12": case "13": case "17": case "24": case "25": 
                     return {"fillColor": "#FFD700", "weight": 2};
+                case "3": 
+                    return {"fillColor": "#4682B4", "weight": 2};
+                default:
+                    return {"fillColor": "#B22222", "weight": 2};
             }
         }
-        function geo_json_0c5b6fb61337a93ed753778f9c327419_highlighter(feature) {
+        function geo_json_a92aa797cbe2cb6cc3d047f63448ac21_highlighter(feature) {
             switch(feature.id) {
                 default:
                     return {"fillOpacity": 0, "weight": 4};
             }
         }
 
-        function geo_json_0c5b6fb61337a93ed753778f9c327419_onEachFeature(feature, layer) {
+        function geo_json_a92aa797cbe2cb6cc3d047f63448ac21_onEachFeature(feature, layer) {
 
             layer.on({
                 mouseout: function(e) {
                     if(typeof e.target.setStyle === "function"){
-                            geo_json_0c5b6fb61337a93ed753778f9c327419.resetStyle(e.target);
+                            geo_json_a92aa797cbe2cb6cc3d047f63448ac21.resetStyle(e.target);
                     }
                 },
                 mouseover: function(e) {
                     if(typeof e.target.setStyle === "function"){
-                        const highlightStyle = geo_json_0c5b6fb61337a93ed753778f9c327419_highlighter(e.target.feature)
+                        const highlightStyle = geo_json_a92aa797cbe2cb6cc3d047f63448ac21_highlighter(e.target.feature)
                         e.target.setStyle(highlightStyle);
                     }
                 },
             });
         };
-        var geo_json_0c5b6fb61337a93ed753778f9c327419 = L.geoJson(null, {
-                onEachFeature: geo_json_0c5b6fb61337a93ed753778f9c327419_onEachFeature,
+        var geo_json_a92aa797cbe2cb6cc3d047f63448ac21 = L.geoJson(null, {
+                onEachFeature: geo_json_a92aa797cbe2cb6cc3d047f63448ac21_onEachFeature,
             
-                style: geo_json_0c5b6fb61337a93ed753778f9c327419_styler,
+                style: geo_json_a92aa797cbe2cb6cc3d047f63448ac21_styler,
             ...{
 }
         });
 
-        function geo_json_0c5b6fb61337a93ed753778f9c327419_add (data) {
-            geo_json_0c5b6fb61337a93ed753778f9c327419
+        function geo_json_a92aa797cbe2cb6cc3d047f63448ac21_add (data) {
+            geo_json_a92aa797cbe2cb6cc3d047f63448ac21
                 .addData(data);
         }
-            geo_json_0c5b6fb61337a93ed753778f9c327419_add({"bbox": [-112.1087, 33.42472, -112.02908, 33.50111], "features": [{"bbox": [-112.09128, 33.46581, -112.08277, 33.47324], "geometry": {"coordinates": [[[[-112.08279, 33.46877], [-112.08279, 33.46877], [-112.0828, 33.46922], [-112.08285, 33.47318], [-112.09127, 33.47324], [-112.09128, 33.4659], [-112.09004, 33.4659], [-112.08277, 33.46581], [-112.08279, 33.46877], [-112.08279, 33.46877], [-112.08279, 33.46877]]]], "type": "MultiPolygon"}, "id": "0", "properties": {"area_id": 8480, "category": "Best", "city": "Phoenix", "city_survey": true, "color": "#3CB371", "commercial": false, "fill": "#76a865", "grade": "A", "industrial": false, "label": "A1", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.08285, 33.46576, -112.07373, 33.47318], "geometry": {"coordinates": [[[[-112.07374, 33.46675], [-112.07374, 33.46704], [-112.07373, 33.47297], [-112.07373, 33.47303], [-112.07373, 33.47303], [-112.07397, 33.47304], [-112.07397, 33.47304], [-112.07916, 33.47312], [-112.07916, 33.47312], [-112.08053, 33.47315], [-112.08285, 33.47318], [-112.08285, 33.47318], [-112.0828, 33.46922], [-112.08279, 33.46877], [-112.08279, 33.46877], [-112.08279, 33.46845], [-112.07601, 33.46844], [-112.07598, 33.46844], [-112.07598, 33.46844], [-112.07594, 33.466], [-112.07594, 33.46579], [-112.07594, 33.46578], [-112.07374, 33.46576], [-112.07374, 33.46576], [-112.07374, 33.46675]]]], "type": "MultiPolygon"}, "id": "1", "properties": {"area_id": 8479, "category": "Best", "city": "Phoenix", "city_survey": true, "color": "#3CB371", "commercial": false, "fill": "#76a865", "grade": "A", "industrial": false, "label": "A2", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.07374, 33.46673, -112.06518, 33.47483], "geometry": {"coordinates": [[[[-112.06525, 33.47298], [-112.06525, 33.47298], [-112.06525, 33.473], [-112.06912, 33.473], [-112.06924, 33.473], [-112.06924, 33.473], [-112.06928, 33.47483], [-112.07368, 33.47482], [-112.0737, 33.47425], [-112.07373, 33.47303], [-112.07373, 33.47303], [-112.07373, 33.47297], [-112.07374, 33.46704], [-112.07374, 33.46675], [-112.0656, 33.46675], [-112.06518, 33.46673], [-112.06525, 33.47298]]]], "type": "MultiPolygon"}, "id": "2", "properties": {"area_id": 8484, "category": "Best", "city": "Phoenix", "city_survey": true, "color": "#3CB371", "commercial": false, "fill": "#76a865", "grade": "A", "industrial": false, "label": "A3", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.06513, 33.48032, -112.05111, 33.48758], "geometry": {"coordinates": [[[-112.06316, 33.48758], [-112.06513, 33.48758], [-112.06511, 33.48386], [-112.06508, 33.48032], [-112.05111, 33.48032], [-112.05112, 33.48343], [-112.05393, 33.48552], [-112.0561, 33.48716], [-112.05609, 33.48194], [-112.06298, 33.48194], [-112.06317, 33.48219], [-112.06316, 33.48758]]], "type": "Polygon"}, "id": "3", "properties": {"area_id": 8482, "category": "Best", "city": "Phoenix", "city_survey": true, "color": "#3CB371", "commercial": false, "fill": "#76a865", "grade": "A", "industrial": false, "label": "A4", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.06952, 33.48034, -112.06508, 33.48386], "geometry": {"coordinates": [[[[-112.06508, 33.48034], [-112.06508, 33.48061], [-112.06511, 33.48386], [-112.06526, 33.48386], [-112.06952, 33.48386], [-112.06946, 33.48036], [-112.06534, 33.48034], [-112.06514, 33.48034], [-112.06513, 33.48034], [-112.06508, 33.48034]]]], "type": "MultiPolygon"}, "id": "4", "properties": {"area_id": 8477, "category": "Best", "city": "Phoenix", "city_survey": true, "color": "#3CB371", "commercial": false, "fill": "#76a865", "grade": "A", "industrial": false, "label": "A5", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.09563, 33.45867, -112.07594, 33.46845], "geometry": {"coordinates": [[[-112.08696, 33.45867], [-112.07775, 33.45867], [-112.07776, 33.46173], [-112.07819, 33.46173], [-112.07822, 33.46579], [-112.07594, 33.46579], [-112.07598, 33.46844], [-112.08279, 33.46845], [-112.08277, 33.46581], [-112.09004, 33.4659], [-112.09558, 33.46591], [-112.09563, 33.4639], [-112.09179, 33.46071], [-112.08701, 33.46072], [-112.08696, 33.45867]]], "type": "Polygon"}, "id": "5", "properties": {"area_id": 8481, "category": "Still Desirable", "city": "Phoenix", "city_survey": true, "color": "#4682B4", "commercial": false, "fill": "#7cb5bd", "grade": "B", "industrial": false, "label": "B1", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.08055, 33.47303, -112.07369, 33.48036], "geometry": {"coordinates": [[[[-112.0737, 33.47425], [-112.07369, 33.47483], [-112.07372, 33.47483], [-112.07377, 33.48036], [-112.07823, 33.48033], [-112.07821, 33.4767], [-112.08055, 33.47666], [-112.08053, 33.47315], [-112.07916, 33.47312], [-112.07916, 33.47312], [-112.07397, 33.47304], [-112.07397, 33.47304], [-112.07373, 33.47303], [-112.0737, 33.47425]]]], "type": "MultiPolygon"}, "id": "6", "properties": {"area_id": 8478, "category": "Still Desirable", "city": "Phoenix", "city_survey": true, "color": "#4682B4", "commercial": false, "fill": "#7cb5bd", "grade": "B", "industrial": false, "label": "B2", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.07383, 33.473, -112.06504, 33.49116], "geometry": {"coordinates": [[[-112.06924, 33.473], [-112.06525, 33.473], [-112.06529, 33.47723], [-112.06504, 33.47723], [-112.06508, 33.48034], [-112.06946, 33.48036], [-112.06952, 33.48386], [-112.06511, 33.48386], [-112.06514, 33.48761], [-112.06947, 33.48759], [-112.06951, 33.49115], [-112.07379, 33.49116], [-112.07377, 33.48757], [-112.07383, 33.48757], [-112.07372, 33.47483], [-112.06928, 33.47483], [-112.06924, 33.473]]], "type": "Polygon"}, "id": "7", "properties": {"area_id": 8476, "category": "Still Desirable", "city": "Phoenix", "city_survey": true, "color": "#4682B4", "commercial": false, "fill": "#7cb5bd", "grade": "B", "industrial": false, "label": "B3", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.06529, 33.46565, -112.05623, 33.47723], "geometry": {"coordinates": [[[[-112.0563, 33.46565], [-112.0563, 33.46588], [-112.05623, 33.47298], [-112.06048, 33.473], [-112.06048, 33.47482], [-112.06004, 33.47482], [-112.06006, 33.47667], [-112.06504, 33.47672], [-112.06504, 33.47723], [-112.06529, 33.47723], [-112.06525, 33.47298], [-112.06518, 33.46673], [-112.06506, 33.46673], [-112.06503, 33.46647], [-112.06502, 33.46589], [-112.06502, 33.46566], [-112.0563, 33.46565]]]], "type": "MultiPolygon"}, "id": "8", "properties": {"area_id": 8487, "category": "Still Desirable", "city": "Phoenix", "city_survey": true, "color": "#4682B4", "commercial": false, "fill": "#7cb5bd", "grade": "B", "industrial": false, "label": "B4", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.07249, 33.45868, -112.04766, 33.46566], "geometry": {"coordinates": [[[[-112.0563, 33.46565], [-112.06502, 33.46566], [-112.06502, 33.46559], [-112.07245, 33.46563], [-112.07243, 33.46143], [-112.07249, 33.46143], [-112.07238, 33.45869], [-112.07237, 33.45869], [-112.04773, 33.45868], [-112.04773, 33.45868], [-112.04769, 33.45868], [-112.04769, 33.45868], [-112.04766, 33.45868], [-112.04771, 33.46503], [-112.04771, 33.46565], [-112.04771, 33.46565], [-112.0563, 33.46563], [-112.0563, 33.46565]]]], "type": "MultiPolygon"}, "id": "9", "properties": {"area_id": 8488, "category": "Still Desirable", "city": "Phoenix", "city_survey": true, "color": "#4682B4", "commercial": false, "fill": "#7cb5bd", "grade": "B", "industrial": false, "label": "B5", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.04776, 33.45863, -112.03051, 33.48033], "geometry": {"coordinates": [[[[-112.03052, 33.4803], [-112.04425, 33.48032], [-112.04776, 33.48033], [-112.04776, 33.48033], [-112.04776, 33.48032], [-112.04769, 33.46565], [-112.04771, 33.46565], [-112.04771, 33.46503], [-112.04766, 33.45868], [-112.04769, 33.45868], [-112.04769, 33.45868], [-112.04769, 33.45868], [-112.04769, 33.45868], [-112.04769, 33.45863], [-112.03052, 33.45864], [-112.03051, 33.45864], [-112.03052, 33.4803]]]], "type": "MultiPolygon"}, "id": "10", "properties": {"area_id": 8490, "category": "Still Desirable", "city": "Phoenix", "city_survey": true, "color": "#4682B4", "commercial": false, "fill": "#7cb5bd", "grade": "B", "industrial": false, "label": "B6", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.06508, 33.46563, -112.04769, 33.48068], "geometry": {"coordinates": [[[[-112.04771, 33.46565], [-112.04769, 33.46565], [-112.04776, 33.48032], [-112.04776, 33.48033], [-112.04776, 33.48068], [-112.05111, 33.48067], [-112.05111, 33.48033], [-112.05111, 33.48032], [-112.06508, 33.48032], [-112.06504, 33.47723], [-112.06504, 33.47672], [-112.06006, 33.47667], [-112.06004, 33.47482], [-112.06048, 33.47482], [-112.06048, 33.473], [-112.05623, 33.47298], [-112.0563, 33.46588], [-112.0563, 33.46565], [-112.0563, 33.46563], [-112.04771, 33.46565], [-112.04771, 33.46565]]]], "type": "MultiPolygon"}, "id": "11", "properties": {"area_id": 8486, "category": "Still Desirable", "city": "Phoenix", "city_survey": true, "color": "#4682B4", "commercial": false, "fill": "#7cb5bd", "grade": "B", "industrial": false, "label": "B7", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.05666, 33.4803, -112.03051, 33.48761], "geometry": {"coordinates": [[[[-112.03052, 33.4803], [-112.03051, 33.4803], [-112.03062, 33.48761], [-112.03907, 33.48761], [-112.03907, 33.48758], [-112.05666, 33.48758], [-112.0561, 33.48716], [-112.05393, 33.48552], [-112.05112, 33.48343], [-112.05111, 33.48067], [-112.04776, 33.48068], [-112.04776, 33.48033], [-112.04776, 33.48033], [-112.04425, 33.48032], [-112.03052, 33.4803]]]], "type": "MultiPolygon"}, "id": "12", "properties": {"area_id": 8483, "category": "Still Desirable", "city": "Phoenix", "city_survey": true, "color": "#4682B4", "commercial": false, "fill": "#7cb5bd", "grade": "B", "industrial": false, "label": "B8", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.08336, 33.48755, -112.03907, 33.50111], "geometry": {"coordinates": [[[[-112.03907, 33.48761], [-112.03911, 33.50104], [-112.04779, 33.50111], [-112.04779, 33.49508], [-112.08336, 33.49508], [-112.083, 33.48755], [-112.07383, 33.48757], [-112.07377, 33.48757], [-112.07379, 33.49116], [-112.06951, 33.49115], [-112.06515, 33.49114], [-112.06514, 33.4878], [-112.06514, 33.48761], [-112.06514, 33.48758], [-112.06513, 33.48758], [-112.06316, 33.48758], [-112.05666, 33.48758], [-112.03907, 33.48758], [-112.03907, 33.48761]]]], "type": "MultiPolygon"}, "id": "13", "properties": {"area_id": 8475, "category": "Definitely Declining", "city": "Phoenix", "city_survey": true, "color": "#FFD700", "commercial": false, "fill": "#ffff00", "grade": "C", "industrial": false, "label": "C1", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.09177, 33.45324, -112.06502, 33.46675], "geometry": {"coordinates": [[[[-112.06502, 33.46566], [-112.06502, 33.46589], [-112.06503, 33.46647], [-112.06506, 33.46673], [-112.06518, 33.46673], [-112.0656, 33.46675], [-112.07374, 33.46675], [-112.07374, 33.46576], [-112.07374, 33.46576], [-112.07594, 33.46578], [-112.07594, 33.46578], [-112.07594, 33.46579], [-112.07822, 33.46579], [-112.07819, 33.46173], [-112.07776, 33.46173], [-112.07775, 33.45867], [-112.08696, 33.45867], [-112.08701, 33.46072], [-112.09177, 33.46071], [-112.08279, 33.45324], [-112.07506, 33.45327], [-112.07507, 33.46141], [-112.07249, 33.46143], [-112.07243, 33.46143], [-112.07245, 33.46563], [-112.06502, 33.46559], [-112.06502, 33.46566]]]], "type": "MultiPolygon"}, "id": "14", "properties": {"area_id": 8485, "category": "Definitely Declining", "city": "Phoenix", "city_survey": true, "color": "#FFD700", "commercial": false, "fill": "#ffff00", "grade": "C", "industrial": false, "label": "C2", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.07241, 33.45229, -112.0476, 33.45869], "geometry": {"coordinates": [[[[-112.04773, 33.45868], [-112.04773, 33.45868], [-112.07237, 33.45869], [-112.07241, 33.45229], [-112.0476, 33.45241], [-112.0476, 33.45241], [-112.04773, 33.45868]]]], "type": "MultiPolygon"}, "id": "15", "properties": {"area_id": 8489, "category": "Definitely Declining", "city": "Phoenix", "city_survey": true, "color": "#FFD700", "commercial": false, "fill": "#ffff00", "grade": "C", "industrial": false, "label": "C3", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.1087, 33.44408, -112.09135, 33.45913], "geometry": {"coordinates": [[[[-112.0957, 33.44419], [-112.09571, 33.45112], [-112.09539, 33.45112], [-112.09135, 33.45114], [-112.09135, 33.45742], [-112.09135, 33.45742], [-112.09343, 33.45913], [-112.09342, 33.45504], [-112.09348, 33.45504], [-112.10056, 33.45493], [-112.10056, 33.45497], [-112.1087, 33.45489], [-112.10866, 33.44408], [-112.10033, 33.44413], [-112.0957, 33.44415], [-112.0957, 33.44416], [-112.0957, 33.44419]]]], "type": "MultiPolygon"}, "id": "16", "properties": {"area_id": 8493, "category": "Definitely Declining", "city": "Phoenix", "city_survey": true, "color": "#FFD700", "commercial": false, "fill": "#ffff00", "grade": "C", "industrial": false, "label": "C4", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.10056, 33.45493, -112.09342, 33.46464], "geometry": {"coordinates": [[[[-112.09343, 33.45913], [-112.09343, 33.45914], [-112.09992, 33.46458], [-112.10039, 33.46464], [-112.10056, 33.45497], [-112.10056, 33.45493], [-112.09348, 33.45504], [-112.09342, 33.45504], [-112.09343, 33.45913]]]], "type": "MultiPolygon"}, "id": "17", "properties": {"area_id": 8492, "category": "Hazardous", "city": "Phoenix", "city_survey": true, "color": "#B22222", "commercial": false, "fill": "#d9838d", "grade": "D", "industrial": false, "label": "D1", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.09571, 33.44419, -112.08535, 33.45742], "geometry": {"coordinates": [[[[-112.09148, 33.44421], [-112.09145, 33.44842], [-112.0861, 33.44843], [-112.08535, 33.44854], [-112.08536, 33.45242], [-112.09135, 33.45742], [-112.09135, 33.45114], [-112.09539, 33.45112], [-112.09571, 33.45112], [-112.0957, 33.44419], [-112.09148, 33.44421]]]], "type": "MultiPolygon"}, "id": "18", "properties": {"area_id": 8494, "category": "Hazardous", "city": "Phoenix", "city_survey": true, "color": "#B22222", "commercial": false, "fill": "#d9838d", "grade": "D", "industrial": false, "label": "D2", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.08701, 33.43315, -112.07508, 33.44223], "geometry": {"coordinates": [[[[-112.07508, 33.43315], [-112.07509, 33.44223], [-112.08701, 33.44222], [-112.087, 33.44037], [-112.08476, 33.4404], [-112.08474, 33.43994], [-112.08256, 33.43994], [-112.08251, 33.4361], [-112.07928, 33.43611], [-112.07919, 33.43318], [-112.07508, 33.43315]]]], "type": "MultiPolygon"}, "id": "19", "properties": {"area_id": 8496, "category": "Hazardous", "city": "Phoenix", "city_survey": true, "color": "#B22222", "commercial": false, "fill": "#d9838d", "grade": "D", "industrial": false, "label": "D3", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.10037, 33.4258, -112.07508, 33.44423], "geometry": {"coordinates": [[[[-112.08701, 33.44222], [-112.08702, 33.44423], [-112.09148, 33.44421], [-112.0957, 33.44419], [-112.0957, 33.44416], [-112.0957, 33.44415], [-112.10033, 33.44413], [-112.10037, 33.43688], [-112.10008, 33.43675], [-112.09118, 33.43671], [-112.09116, 33.43658], [-112.09108, 33.42589], [-112.0751, 33.4258], [-112.07508, 33.43315], [-112.07508, 33.43315], [-112.07919, 33.43318], [-112.07928, 33.43611], [-112.08251, 33.4361], [-112.08256, 33.43994], [-112.08474, 33.43994], [-112.08476, 33.4404], [-112.087, 33.44037], [-112.08701, 33.44222]]]], "type": "MultiPolygon"}, "id": "20", "properties": {"area_id": 8495, "category": "Hazardous", "city": "Phoenix", "city_survey": true, "color": "#B22222", "commercial": false, "fill": "#d9838d", "grade": "D", "industrial": false, "label": "D4", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.07244, 33.42944, -112.03066, 33.44437], "geometry": {"coordinates": [[[[-112.07243, 33.43694], [-112.07244, 33.42944], [-112.03088, 33.42944], [-112.03066, 33.44437], [-112.03066, 33.44437], [-112.04746, 33.44432], [-112.04746, 33.44432], [-112.04731, 33.44019], [-112.0487, 33.44014], [-112.0651, 33.44023], [-112.0651, 33.44006], [-112.06865, 33.44004], [-112.06864, 33.43694], [-112.07243, 33.43694]]]], "type": "MultiPolygon"}, "id": "21", "properties": {"area_id": 8498, "category": "Hazardous", "city": "Phoenix", "city_survey": true, "color": "#B22222", "commercial": false, "fill": "#d9838d", "grade": "D", "industrial": false, "label": "D5", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.06515, 33.44432, -112.03057, 33.45068], "geometry": {"coordinates": [[[[-112.03066, 33.44437], [-112.03057, 33.45068], [-112.06515, 33.4505], [-112.06503, 33.4459], [-112.0475, 33.44597], [-112.04746, 33.44432], [-112.03066, 33.44437]]]], "type": "MultiPolygon"}, "id": "22", "properties": {"area_id": 8499, "category": "Hazardous", "city": "Phoenix", "city_survey": true, "color": "#B22222", "commercial": false, "fill": "#d9838d", "grade": "D", "industrial": false, "label": "D6", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.04773, 33.45241, -112.03052, 33.45868], "geometry": {"coordinates": [[[[-112.04769, 33.45868], [-112.04773, 33.45868], [-112.0476, 33.45241], [-112.03058, 33.45252], [-112.03052, 33.45864], [-112.04769, 33.45863], [-112.04769, 33.45868]]]], "type": "MultiPolygon"}, "id": "23", "properties": {"area_id": 8491, "category": "Hazardous", "city": "Phoenix", "city_survey": true, "color": "#B22222", "commercial": false, "fill": "#d9838d", "grade": "D", "industrial": false, "label": "D7", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.07243, 33.43694, -112.0651, 33.44234], "geometry": {"coordinates": [[[[-112.07243, 33.43694], [-112.06864, 33.43694], [-112.06865, 33.44004], [-112.0651, 33.44006], [-112.0651, 33.44023], [-112.06516, 33.44234], [-112.07243, 33.44228], [-112.07243, 33.43695], [-112.07243, 33.43694], [-112.07243, 33.43694]]]], "type": "MultiPolygon"}, "id": "24", "properties": {"area_id": 8497, "category": "Hazardous", "city": "Phoenix", "city_survey": true, "color": "#B22222", "commercial": false, "fill": "#d9838d", "grade": "D", "industrial": false, "label": "D8", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.09992, 33.42472, -112.02908, 33.46609], "geometry": {"coordinates": [[[-112.09563, 33.4639], [-112.09841, 33.46609], [-112.09992, 33.46458], [-112.09343, 33.45914], [-112.09343, 33.45913], [-112.09135, 33.45742], [-112.08536, 33.45242], [-112.08535, 33.44854], [-112.0861, 33.44843], [-112.09145, 33.44842], [-112.09148, 33.44421], [-112.08702, 33.44423], [-112.08701, 33.44222], [-112.07509, 33.44223], [-112.07508, 33.43315], [-112.0751, 33.4258], [-112.07518, 33.42472], [-112.07341, 33.42481], [-112.07238, 33.42553], [-112.07244, 33.42944], [-112.07243, 33.43694], [-112.07243, 33.43695], [-112.07243, 33.44228], [-112.06516, 33.44234], [-112.06525, 33.44424], [-112.04746, 33.44432], [-112.0475, 33.44597], [-112.06503, 33.4459], [-112.06515, 33.4505], [-112.04764, 33.45059], [-112.03057, 33.45068], [-112.02919, 33.45064], [-112.02908, 33.4525], [-112.03058, 33.45252], [-112.0476, 33.45241], [-112.07241, 33.45229], [-112.07237, 33.45869], [-112.07238, 33.45869], [-112.07249, 33.46143], [-112.07507, 33.46141], [-112.07506, 33.45327], [-112.08279, 33.45324], [-112.09177, 33.46071], [-112.09179, 33.46071], [-112.09563, 33.4639]]], "type": "Polygon"}, "id": "25", "properties": {"area_id": 11165, "category": "Business and Industrial", "city": "Phoenix", "city_survey": true, "color": "#C0C0C0", "commercial": true, "fill": "#000000", "grade": null, "industrial": true, "label": "Business and Industrial", "residential": false, "state": "AZ"}, "type": "Feature"}], "type": "FeatureCollection"});
+            geo_json_a92aa797cbe2cb6cc3d047f63448ac21_add({"bbox": [-112.1087, 33.42472, -112.02908, 33.50111], "features": [{"bbox": [-112.09128, 33.46581, -112.08277, 33.47324], "geometry": {"coordinates": [[[[-112.08279, 33.46877], [-112.08279, 33.46877], [-112.0828, 33.46922], [-112.08285, 33.47318], [-112.09127, 33.47324], [-112.09128, 33.4659], [-112.09004, 33.4659], [-112.08277, 33.46581], [-112.08279, 33.46877], [-112.08279, 33.46877], [-112.08279, 33.46877]]]], "type": "MultiPolygon"}, "id": "0", "properties": {"area_id": 8480, "category": "Best", "city": "Phoenix", "city_survey": true, "color": "#3CB371", "commercial": false, "fill": "#76a865", "grade": "A", "industrial": false, "label": "A1", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.08285, 33.46576, -112.07373, 33.47318], "geometry": {"coordinates": [[[[-112.07374, 33.46675], [-112.07374, 33.46704], [-112.07373, 33.47297], [-112.07373, 33.47303], [-112.07373, 33.47303], [-112.07397, 33.47304], [-112.07397, 33.47304], [-112.07916, 33.47312], [-112.07916, 33.47312], [-112.08053, 33.47315], [-112.08285, 33.47318], [-112.08285, 33.47318], [-112.0828, 33.46922], [-112.08279, 33.46877], [-112.08279, 33.46877], [-112.08279, 33.46845], [-112.07601, 33.46844], [-112.07598, 33.46844], [-112.07598, 33.46844], [-112.07594, 33.466], [-112.07594, 33.46579], [-112.07594, 33.46578], [-112.07374, 33.46576], [-112.07374, 33.46576], [-112.07374, 33.46675]]]], "type": "MultiPolygon"}, "id": "1", "properties": {"area_id": 8479, "category": "Best", "city": "Phoenix", "city_survey": true, "color": "#3CB371", "commercial": false, "fill": "#76a865", "grade": "A", "industrial": false, "label": "A2", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.07374, 33.46673, -112.06518, 33.47483], "geometry": {"coordinates": [[[[-112.06525, 33.47298], [-112.06525, 33.47298], [-112.06525, 33.473], [-112.06912, 33.473], [-112.06924, 33.473], [-112.06924, 33.473], [-112.06928, 33.47483], [-112.07368, 33.47482], [-112.0737, 33.47425], [-112.07373, 33.47303], [-112.07373, 33.47303], [-112.07373, 33.47297], [-112.07374, 33.46704], [-112.07374, 33.46675], [-112.0656, 33.46675], [-112.06518, 33.46673], [-112.06525, 33.47298]]]], "type": "MultiPolygon"}, "id": "2", "properties": {"area_id": 8484, "category": "Best", "city": "Phoenix", "city_survey": true, "color": "#3CB371", "commercial": false, "fill": "#76a865", "grade": "A", "industrial": false, "label": "A3", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.06513, 33.48032, -112.05111, 33.48758], "geometry": {"coordinates": [[[-112.06316, 33.48758], [-112.06513, 33.48758], [-112.06511, 33.48386], [-112.06508, 33.48032], [-112.05111, 33.48032], [-112.05112, 33.48343], [-112.05393, 33.48552], [-112.0561, 33.48716], [-112.05609, 33.48194], [-112.06298, 33.48194], [-112.06317, 33.48219], [-112.06316, 33.48758]]], "type": "Polygon"}, "id": "3", "properties": {"area_id": 8482, "category": "Best", "city": "Phoenix", "city_survey": true, "color": "#3CB371", "commercial": false, "fill": "#76a865", "grade": "A", "industrial": false, "label": "A4", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.06952, 33.48034, -112.06508, 33.48386], "geometry": {"coordinates": [[[[-112.06508, 33.48034], [-112.06508, 33.48061], [-112.06511, 33.48386], [-112.06526, 33.48386], [-112.06952, 33.48386], [-112.06946, 33.48036], [-112.06534, 33.48034], [-112.06514, 33.48034], [-112.06513, 33.48034], [-112.06508, 33.48034]]]], "type": "MultiPolygon"}, "id": "4", "properties": {"area_id": 8477, "category": "Best", "city": "Phoenix", "city_survey": true, "color": "#3CB371", "commercial": false, "fill": "#76a865", "grade": "A", "industrial": false, "label": "A5", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.09563, 33.45867, -112.07594, 33.46845], "geometry": {"coordinates": [[[-112.08696, 33.45867], [-112.07775, 33.45867], [-112.07776, 33.46173], [-112.07819, 33.46173], [-112.07822, 33.46579], [-112.07594, 33.46579], [-112.07598, 33.46844], [-112.08279, 33.46845], [-112.08277, 33.46581], [-112.09004, 33.4659], [-112.09558, 33.46591], [-112.09563, 33.4639], [-112.09179, 33.46071], [-112.08701, 33.46072], [-112.08696, 33.45867]]], "type": "Polygon"}, "id": "5", "properties": {"area_id": 8481, "category": "Still Desirable", "city": "Phoenix", "city_survey": true, "color": "#4682B4", "commercial": false, "fill": "#7cb5bd", "grade": "B", "industrial": false, "label": "B1", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.08055, 33.47303, -112.07369, 33.48036], "geometry": {"coordinates": [[[[-112.0737, 33.47425], [-112.07369, 33.47483], [-112.07372, 33.47483], [-112.07377, 33.48036], [-112.07823, 33.48033], [-112.07821, 33.4767], [-112.08055, 33.47666], [-112.08053, 33.47315], [-112.07916, 33.47312], [-112.07916, 33.47312], [-112.07397, 33.47304], [-112.07397, 33.47304], [-112.07373, 33.47303], [-112.0737, 33.47425]]]], "type": "MultiPolygon"}, "id": "6", "properties": {"area_id": 8478, "category": "Still Desirable", "city": "Phoenix", "city_survey": true, "color": "#4682B4", "commercial": false, "fill": "#7cb5bd", "grade": "B", "industrial": false, "label": "B2", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.07383, 33.473, -112.06504, 33.49116], "geometry": {"coordinates": [[[-112.06924, 33.473], [-112.06525, 33.473], [-112.06529, 33.47723], [-112.06504, 33.47723], [-112.06508, 33.48034], [-112.06946, 33.48036], [-112.06952, 33.48386], [-112.06511, 33.48386], [-112.06514, 33.48761], [-112.06947, 33.48759], [-112.06951, 33.49115], [-112.07379, 33.49116], [-112.07377, 33.48757], [-112.07383, 33.48757], [-112.07372, 33.47483], [-112.06928, 33.47483], [-112.06924, 33.473]]], "type": "Polygon"}, "id": "7", "properties": {"area_id": 8476, "category": "Still Desirable", "city": "Phoenix", "city_survey": true, "color": "#4682B4", "commercial": false, "fill": "#7cb5bd", "grade": "B", "industrial": false, "label": "B3", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.06529, 33.46565, -112.05623, 33.47723], "geometry": {"coordinates": [[[[-112.0563, 33.46565], [-112.0563, 33.46588], [-112.05623, 33.47298], [-112.06048, 33.473], [-112.06048, 33.47482], [-112.06004, 33.47482], [-112.06006, 33.47667], [-112.06504, 33.47672], [-112.06504, 33.47723], [-112.06529, 33.47723], [-112.06525, 33.47298], [-112.06518, 33.46673], [-112.06506, 33.46673], [-112.06503, 33.46647], [-112.06502, 33.46589], [-112.06502, 33.46566], [-112.0563, 33.46565]]]], "type": "MultiPolygon"}, "id": "8", "properties": {"area_id": 8487, "category": "Still Desirable", "city": "Phoenix", "city_survey": true, "color": "#4682B4", "commercial": false, "fill": "#7cb5bd", "grade": "B", "industrial": false, "label": "B4", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.07249, 33.45868, -112.04766, 33.46566], "geometry": {"coordinates": [[[[-112.0563, 33.46565], [-112.06502, 33.46566], [-112.06502, 33.46559], [-112.07245, 33.46563], [-112.07243, 33.46143], [-112.07249, 33.46143], [-112.07238, 33.45869], [-112.07237, 33.45869], [-112.04773, 33.45868], [-112.04773, 33.45868], [-112.04769, 33.45868], [-112.04769, 33.45868], [-112.04766, 33.45868], [-112.04771, 33.46503], [-112.04771, 33.46565], [-112.04771, 33.46565], [-112.0563, 33.46563], [-112.0563, 33.46565]]]], "type": "MultiPolygon"}, "id": "9", "properties": {"area_id": 8488, "category": "Still Desirable", "city": "Phoenix", "city_survey": true, "color": "#4682B4", "commercial": false, "fill": "#7cb5bd", "grade": "B", "industrial": false, "label": "B5", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.04776, 33.45863, -112.03051, 33.48033], "geometry": {"coordinates": [[[[-112.03052, 33.4803], [-112.04425, 33.48032], [-112.04776, 33.48033], [-112.04776, 33.48033], [-112.04776, 33.48032], [-112.04769, 33.46565], [-112.04771, 33.46565], [-112.04771, 33.46503], [-112.04766, 33.45868], [-112.04769, 33.45868], [-112.04769, 33.45868], [-112.04769, 33.45868], [-112.04769, 33.45868], [-112.04769, 33.45863], [-112.03052, 33.45864], [-112.03051, 33.45864], [-112.03052, 33.4803]]]], "type": "MultiPolygon"}, "id": "10", "properties": {"area_id": 8490, "category": "Still Desirable", "city": "Phoenix", "city_survey": true, "color": "#4682B4", "commercial": false, "fill": "#7cb5bd", "grade": "B", "industrial": false, "label": "B6", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.06508, 33.46563, -112.04769, 33.48068], "geometry": {"coordinates": [[[[-112.04771, 33.46565], [-112.04769, 33.46565], [-112.04776, 33.48032], [-112.04776, 33.48033], [-112.04776, 33.48068], [-112.05111, 33.48067], [-112.05111, 33.48033], [-112.05111, 33.48032], [-112.06508, 33.48032], [-112.06504, 33.47723], [-112.06504, 33.47672], [-112.06006, 33.47667], [-112.06004, 33.47482], [-112.06048, 33.47482], [-112.06048, 33.473], [-112.05623, 33.47298], [-112.0563, 33.46588], [-112.0563, 33.46565], [-112.0563, 33.46563], [-112.04771, 33.46565], [-112.04771, 33.46565]]]], "type": "MultiPolygon"}, "id": "11", "properties": {"area_id": 8486, "category": "Still Desirable", "city": "Phoenix", "city_survey": true, "color": "#4682B4", "commercial": false, "fill": "#7cb5bd", "grade": "B", "industrial": false, "label": "B7", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.05666, 33.4803, -112.03051, 33.48761], "geometry": {"coordinates": [[[[-112.03052, 33.4803], [-112.03051, 33.4803], [-112.03062, 33.48761], [-112.03907, 33.48761], [-112.03907, 33.48758], [-112.05666, 33.48758], [-112.0561, 33.48716], [-112.05393, 33.48552], [-112.05112, 33.48343], [-112.05111, 33.48067], [-112.04776, 33.48068], [-112.04776, 33.48033], [-112.04776, 33.48033], [-112.04425, 33.48032], [-112.03052, 33.4803]]]], "type": "MultiPolygon"}, "id": "12", "properties": {"area_id": 8483, "category": "Still Desirable", "city": "Phoenix", "city_survey": true, "color": "#4682B4", "commercial": false, "fill": "#7cb5bd", "grade": "B", "industrial": false, "label": "B8", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.08336, 33.48755, -112.03907, 33.50111], "geometry": {"coordinates": [[[[-112.03907, 33.48761], [-112.03911, 33.50104], [-112.04779, 33.50111], [-112.04779, 33.49508], [-112.08336, 33.49508], [-112.083, 33.48755], [-112.07383, 33.48757], [-112.07377, 33.48757], [-112.07379, 33.49116], [-112.06951, 33.49115], [-112.06515, 33.49114], [-112.06514, 33.4878], [-112.06514, 33.48761], [-112.06514, 33.48758], [-112.06513, 33.48758], [-112.06316, 33.48758], [-112.05666, 33.48758], [-112.03907, 33.48758], [-112.03907, 33.48761]]]], "type": "MultiPolygon"}, "id": "13", "properties": {"area_id": 8475, "category": "Definitely Declining", "city": "Phoenix", "city_survey": true, "color": "#FFD700", "commercial": false, "fill": "#ffff00", "grade": "C", "industrial": false, "label": "C1", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.09177, 33.45324, -112.06502, 33.46675], "geometry": {"coordinates": [[[[-112.06502, 33.46566], [-112.06502, 33.46589], [-112.06503, 33.46647], [-112.06506, 33.46673], [-112.06518, 33.46673], [-112.0656, 33.46675], [-112.07374, 33.46675], [-112.07374, 33.46576], [-112.07374, 33.46576], [-112.07594, 33.46578], [-112.07594, 33.46578], [-112.07594, 33.46579], [-112.07822, 33.46579], [-112.07819, 33.46173], [-112.07776, 33.46173], [-112.07775, 33.45867], [-112.08696, 33.45867], [-112.08701, 33.46072], [-112.09177, 33.46071], [-112.08279, 33.45324], [-112.07506, 33.45327], [-112.07507, 33.46141], [-112.07249, 33.46143], [-112.07243, 33.46143], [-112.07245, 33.46563], [-112.06502, 33.46559], [-112.06502, 33.46566]]]], "type": "MultiPolygon"}, "id": "14", "properties": {"area_id": 8485, "category": "Definitely Declining", "city": "Phoenix", "city_survey": true, "color": "#FFD700", "commercial": false, "fill": "#ffff00", "grade": "C", "industrial": false, "label": "C2", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.07241, 33.45229, -112.0476, 33.45869], "geometry": {"coordinates": [[[[-112.04773, 33.45868], [-112.04773, 33.45868], [-112.07237, 33.45869], [-112.07241, 33.45229], [-112.0476, 33.45241], [-112.0476, 33.45241], [-112.04773, 33.45868]]]], "type": "MultiPolygon"}, "id": "15", "properties": {"area_id": 8489, "category": "Definitely Declining", "city": "Phoenix", "city_survey": true, "color": "#FFD700", "commercial": false, "fill": "#ffff00", "grade": "C", "industrial": false, "label": "C3", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.1087, 33.44408, -112.09135, 33.45913], "geometry": {"coordinates": [[[[-112.0957, 33.44419], [-112.09571, 33.45112], [-112.09539, 33.45112], [-112.09135, 33.45114], [-112.09135, 33.45742], [-112.09135, 33.45742], [-112.09343, 33.45913], [-112.09342, 33.45504], [-112.09348, 33.45504], [-112.10056, 33.45493], [-112.10056, 33.45497], [-112.1087, 33.45489], [-112.10866, 33.44408], [-112.10033, 33.44413], [-112.0957, 33.44415], [-112.0957, 33.44416], [-112.0957, 33.44419]]]], "type": "MultiPolygon"}, "id": "16", "properties": {"area_id": 8493, "category": "Definitely Declining", "city": "Phoenix", "city_survey": true, "color": "#FFD700", "commercial": false, "fill": "#ffff00", "grade": "C", "industrial": false, "label": "C4", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.10056, 33.45493, -112.09342, 33.46464], "geometry": {"coordinates": [[[[-112.09343, 33.45913], [-112.09343, 33.45914], [-112.09992, 33.46458], [-112.10039, 33.46464], [-112.10056, 33.45497], [-112.10056, 33.45493], [-112.09348, 33.45504], [-112.09342, 33.45504], [-112.09343, 33.45913]]]], "type": "MultiPolygon"}, "id": "17", "properties": {"area_id": 8492, "category": "Hazardous", "city": "Phoenix", "city_survey": true, "color": "#B22222", "commercial": false, "fill": "#d9838d", "grade": "D", "industrial": false, "label": "D1", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.09571, 33.44419, -112.08535, 33.45742], "geometry": {"coordinates": [[[[-112.09148, 33.44421], [-112.09145, 33.44842], [-112.0861, 33.44843], [-112.08535, 33.44854], [-112.08536, 33.45242], [-112.09135, 33.45742], [-112.09135, 33.45114], [-112.09539, 33.45112], [-112.09571, 33.45112], [-112.0957, 33.44419], [-112.09148, 33.44421]]]], "type": "MultiPolygon"}, "id": "18", "properties": {"area_id": 8494, "category": "Hazardous", "city": "Phoenix", "city_survey": true, "color": "#B22222", "commercial": false, "fill": "#d9838d", "grade": "D", "industrial": false, "label": "D2", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.08701, 33.43315, -112.07508, 33.44223], "geometry": {"coordinates": [[[[-112.07508, 33.43315], [-112.07509, 33.44223], [-112.08701, 33.44222], [-112.087, 33.44037], [-112.08476, 33.4404], [-112.08474, 33.43994], [-112.08256, 33.43994], [-112.08251, 33.4361], [-112.07928, 33.43611], [-112.07919, 33.43318], [-112.07508, 33.43315]]]], "type": "MultiPolygon"}, "id": "19", "properties": {"area_id": 8496, "category": "Hazardous", "city": "Phoenix", "city_survey": true, "color": "#B22222", "commercial": false, "fill": "#d9838d", "grade": "D", "industrial": false, "label": "D3", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.10037, 33.4258, -112.07508, 33.44423], "geometry": {"coordinates": [[[[-112.08701, 33.44222], [-112.08702, 33.44423], [-112.09148, 33.44421], [-112.0957, 33.44419], [-112.0957, 33.44416], [-112.0957, 33.44415], [-112.10033, 33.44413], [-112.10037, 33.43688], [-112.10008, 33.43675], [-112.09118, 33.43671], [-112.09116, 33.43658], [-112.09108, 33.42589], [-112.0751, 33.4258], [-112.07508, 33.43315], [-112.07508, 33.43315], [-112.07919, 33.43318], [-112.07928, 33.43611], [-112.08251, 33.4361], [-112.08256, 33.43994], [-112.08474, 33.43994], [-112.08476, 33.4404], [-112.087, 33.44037], [-112.08701, 33.44222]]]], "type": "MultiPolygon"}, "id": "20", "properties": {"area_id": 8495, "category": "Hazardous", "city": "Phoenix", "city_survey": true, "color": "#B22222", "commercial": false, "fill": "#d9838d", "grade": "D", "industrial": false, "label": "D4", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.07244, 33.42944, -112.03066, 33.44437], "geometry": {"coordinates": [[[[-112.07243, 33.43694], [-112.07244, 33.42944], [-112.03088, 33.42944], [-112.03066, 33.44437], [-112.03066, 33.44437], [-112.04746, 33.44432], [-112.04746, 33.44432], [-112.04731, 33.44019], [-112.0487, 33.44014], [-112.0651, 33.44023], [-112.0651, 33.44006], [-112.06865, 33.44004], [-112.06864, 33.43694], [-112.07243, 33.43694]]]], "type": "MultiPolygon"}, "id": "21", "properties": {"area_id": 8498, "category": "Hazardous", "city": "Phoenix", "city_survey": true, "color": "#B22222", "commercial": false, "fill": "#d9838d", "grade": "D", "industrial": false, "label": "D5", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.06515, 33.44432, -112.03057, 33.45068], "geometry": {"coordinates": [[[[-112.03066, 33.44437], [-112.03057, 33.45068], [-112.06515, 33.4505], [-112.06503, 33.4459], [-112.0475, 33.44597], [-112.04746, 33.44432], [-112.03066, 33.44437]]]], "type": "MultiPolygon"}, "id": "22", "properties": {"area_id": 8499, "category": "Hazardous", "city": "Phoenix", "city_survey": true, "color": "#B22222", "commercial": false, "fill": "#d9838d", "grade": "D", "industrial": false, "label": "D6", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.04773, 33.45241, -112.03052, 33.45868], "geometry": {"coordinates": [[[[-112.04769, 33.45868], [-112.04773, 33.45868], [-112.0476, 33.45241], [-112.03058, 33.45252], [-112.03052, 33.45864], [-112.04769, 33.45863], [-112.04769, 33.45868]]]], "type": "MultiPolygon"}, "id": "23", "properties": {"area_id": 8491, "category": "Hazardous", "city": "Phoenix", "city_survey": true, "color": "#B22222", "commercial": false, "fill": "#d9838d", "grade": "D", "industrial": false, "label": "D7", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.07243, 33.43694, -112.0651, 33.44234], "geometry": {"coordinates": [[[[-112.07243, 33.43694], [-112.06864, 33.43694], [-112.06865, 33.44004], [-112.0651, 33.44006], [-112.0651, 33.44023], [-112.06516, 33.44234], [-112.07243, 33.44228], [-112.07243, 33.43695], [-112.07243, 33.43694], [-112.07243, 33.43694]]]], "type": "MultiPolygon"}, "id": "24", "properties": {"area_id": 8497, "category": "Hazardous", "city": "Phoenix", "city_survey": true, "color": "#B22222", "commercial": false, "fill": "#d9838d", "grade": "D", "industrial": false, "label": "D8", "residential": true, "state": "AZ"}, "type": "Feature"}, {"bbox": [-112.09992, 33.42472, -112.02908, 33.46609], "geometry": {"coordinates": [[[-112.09563, 33.4639], [-112.09841, 33.46609], [-112.09992, 33.46458], [-112.09343, 33.45914], [-112.09343, 33.45913], [-112.09135, 33.45742], [-112.08536, 33.45242], [-112.08535, 33.44854], [-112.0861, 33.44843], [-112.09145, 33.44842], [-112.09148, 33.44421], [-112.08702, 33.44423], [-112.08701, 33.44222], [-112.07509, 33.44223], [-112.07508, 33.43315], [-112.0751, 33.4258], [-112.07518, 33.42472], [-112.07341, 33.42481], [-112.07238, 33.42553], [-112.07244, 33.42944], [-112.07243, 33.43694], [-112.07243, 33.43695], [-112.07243, 33.44228], [-112.06516, 33.44234], [-112.06525, 33.44424], [-112.04746, 33.44432], [-112.0475, 33.44597], [-112.06503, 33.4459], [-112.06515, 33.4505], [-112.04764, 33.45059], [-112.03057, 33.45068], [-112.02919, 33.45064], [-112.02908, 33.4525], [-112.03058, 33.45252], [-112.0476, 33.45241], [-112.07241, 33.45229], [-112.07237, 33.45869], [-112.07238, 33.45869], [-112.07249, 33.46143], [-112.07507, 33.46141], [-112.07506, 33.45327], [-112.08279, 33.45324], [-112.09177, 33.46071], [-112.09179, 33.46071], [-112.09563, 33.4639]]], "type": "Polygon"}, "id": "25", "properties": {"area_id": 11165, "category": "Business and Industrial", "city": "Phoenix", "city_survey": true, "color": "#C0C0C0", "commercial": true, "fill": "#000000", "grade": null, "industrial": true, "label": "Business and Industrial", "residential": false, "state": "AZ"}, "type": "Feature"}], "type": "FeatureCollection"});
 
         
     
-    geo_json_0c5b6fb61337a93ed753778f9c327419.bindTooltip(
+    geo_json_a92aa797cbe2cb6cc3d047f63448ac21.bindTooltip(
     function(layer){
     let div = L.DomUtil.create('div');
     
@@ -338,43 +338,43 @@
 });
                      
     
-            geo_json_0c5b6fb61337a93ed753778f9c327419.addTo(map_c2d8ec477bc76efaad103da204c3c8ab);
+            geo_json_a92aa797cbe2cb6cc3d047f63448ac21.addTo(map_7cfb1b447ed2f0b066fc9ae1a8da02cb);
         
     
-            map_c2d8ec477bc76efaad103da204c3c8ab.fitBounds(
+            map_7cfb1b447ed2f0b066fc9ae1a8da02cb.fitBounds(
                 [[33.42472, -112.1087], [33.50111, -112.02908]],
                 {}
             );
         
     
-            var layer_control_50ba214b10bde62e5e165da1997b0831_layers = {
+            var layer_control_af2be5322af7aa08961b9339e7579c14_layers = {
                 base_layers : {
-                    "openstreetmap" : tile_layer_b9a91c020e24bdab29dd370d96c68686,
+                    "openstreetmap" : tile_layer_ccb91a5ab279994fc40151a023886b09,
                 },
                 overlays :  {
                     "CartoDB.Positron" : tile_layer_ee80f4c56756b8dba7a4bdd71bf11662,
-                    "Phoenix" : geo_json_0c5b6fb61337a93ed753778f9c327419,
+                    "Phoenix" : geo_json_a92aa797cbe2cb6cc3d047f63448ac21,
                 },
             };
-            let layer_control_50ba214b10bde62e5e165da1997b0831 = L.control.layers(
-                layer_control_50ba214b10bde62e5e165da1997b0831_layers.base_layers,
-                layer_control_50ba214b10bde62e5e165da1997b0831_layers.overlays,
+            let layer_control_af2be5322af7aa08961b9339e7579c14 = L.control.layers(
+                layer_control_af2be5322af7aa08961b9339e7579c14_layers.base_layers,
+                layer_control_af2be5322af7aa08961b9339e7579c14_layers.overlays,
                 {
   "position": "topright",
   "collapsed": true,
   "autoZIndex": true,
 }
-            ).addTo(map_c2d8ec477bc76efaad103da204c3c8ab);
+            ).addTo(map_7cfb1b447ed2f0b066fc9ae1a8da02cb);
 
         
     
-            tile_layer_b9a91c020e24bdab29dd370d96c68686.addTo(map_c2d8ec477bc76efaad103da204c3c8ab);
+            tile_layer_ccb91a5ab279994fc40151a023886b09.addTo(map_7cfb1b447ed2f0b066fc9ae1a8da02cb);
         
     
-            tile_layer_ee80f4c56756b8dba7a4bdd71bf11662.addTo(map_c2d8ec477bc76efaad103da204c3c8ab);
+            tile_layer_ee80f4c56756b8dba7a4bdd71bf11662.addTo(map_7cfb1b447ed2f0b066fc9ae1a8da02cb);
         
     
-            geo_json_0c5b6fb61337a93ed753778f9c327419.addTo(map_c2d8ec477bc76efaad103da204c3c8ab);
+            geo_json_a92aa797cbe2cb6cc3d047f63448ac21.addTo(map_7cfb1b447ed2f0b066fc9ae1a8da02cb);
         
 </script>
 </html>
