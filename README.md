@@ -8,7 +8,7 @@
 🦸 Keshwanth Puligulla
 🦹 Viti Eachambadi
 
-## Interactive Map Highlighting Spatial Inqueity in San Francisco [Here](https://espm-157.github.io/spatial-keshwanth-viti-3/)
+## Interactive Map Highlighting Spatial Inequity in San Francisco [Here](https://espm-157.github.io/spatial-keshwanth-viti-3/)
 
 ## General Repository Overview
 
